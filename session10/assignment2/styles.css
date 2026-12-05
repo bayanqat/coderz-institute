@@ -1,0 +1,278 @@
+:root {
+  --page-background: #f1f7f6;
+  --panel-inverse-text: #ffffff;
+  --accent: #0f766e;
+  --primary-text: #163a3b;
+  --secondary-text: #587472;
+  --border: #cfe3df;
+  --pale-background: #ddf3ee;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--page-background);
+  color: var(--primary-text);
+  margin: 0;
+  padding: 0;
+  padding-bottom: 80px;
+}
+
+h1,
+h2,
+h3,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+.siteHeader {
+  background-color: var(--panel-inverse-text);
+  border-bottom: 1px solid var(--border);
+}
+
+.headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 22px;
+}
+
+.logo {
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tagline {
+  color: var(--secondary-text);
+  font-size: 11px;
+}
+
+.intro {
+  padding-block: 32px 28px;
+}
+
+.eyebrow {
+  display: block;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.intro h1 {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.intro p {
+  color: var(--secondary-text);
+  font-size: 14px;
+}
+
+.schedule {
+  box-sizing: border-box;
+  height: 300px;
+  overflow-y: auto;
+  background-color: var(--panel-inverse-text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.scheduleTitle {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: var(--accent);
+  color: var(--panel-inverse-text);
+  font-size: 20px;
+  padding: 18px 20px;
+}
+
+.session {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.session:last-child {
+  border-bottom: 0;
+}
+
+.session time {
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.session h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.session p {
+  color: var(--secondary-text);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.schedule:focus-visible,
+.partnersBox:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.partners {
+  margin-top: 28px;
+}
+
+.partners h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.partnersBox {
+  overflow-x: auto;
+  background-color: var(--panel-inverse-text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.partnersRow {
+  display: flex;
+  gap: 14px;
+  width: 1218px;
+}
+
+.partnersRow li {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 64px;
+  background-color: var(--pale-background);
+  color: var(--accent);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.card {
+  background-color: var(--panel-inverse-text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 20px;
+  margin-top: 24px;
+  scroll-margin-top: 20px;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.card p + p {
+  margin-top: 8px;
+}
+
+.siteFooter {
+  border-top: 1px solid var(--border);
+  padding-block: 20px;
+  margin-top: 40px;
+}
+
+.siteFooter p {
+  color: var(--secondary-text);
+  font-size: 11px;
+}
+
+.helpLink {
+  position: fixed;
+  bottom: 20px;
+  inset-inline-end: 20px;
+  z-index: 10;
+  background-color: var(--accent);
+  color: var(--panel-inverse-text);
+  border-radius: 50px;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 10px 20px;
+  box-shadow: 0 4px 12px rgba(22, 58, 59, 0.2);
+}
+
+.helpLink:hover {
+  background-color: #0b5f58;
+}
+
+.helpLink:focus-visible {
+  outline: 2px solid var(--primary-text);
+  outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .headerInner {
+    padding-block: 18px;
+  }
+
+  .intro {
+    padding-block: 24px;
+  }
+
+  .intro h1 {
+    font-size: 24px;
+  }
+
+  .session {
+    gap: 14px;
+    padding-inline: 16px;
+  }
+
+  .partnersRow li {
+    font-size: 13px;
+  }
+
+  .siteFooter {
+    margin-top: 32px;
+  }
+}
+
+@media (max-width: 360px) {
+  .headerInner {
+    flex-wrap: wrap;
+  }
+
+  .intro h1 {
+    font-size: 22px;
+  }
+
+  .card {
+    padding-inline: 14px;
+  }
+}
