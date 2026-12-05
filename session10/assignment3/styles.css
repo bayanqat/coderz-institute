@@ -1,151 +1,142 @@
-/* البطاقة هي مرجع الشارة (relative)، والمسافة العلوية تفسح مكانًا للشارة فوق النص */
 .booking {
-  position:relative;
-  padding-top:58px;
+  position: relative;
+  padding-top: 58px;
 }
 
-/* الشارة تتبع نهاية السطر (inset-inline-end) فتنقلب مع dir */
 .badge {
-  position:absolute;
-  inset-block-start:12px;
-  inset-inline-end:12px;
-  max-width:calc(100% - 24px);
-  padding:3px 10px;
-  border-radius:20px;
-  background:var(--soft);
-  color:var(--accent);
-  font-size:12px;
+  position: absolute;
+  inset-block-start: 12px;
+  inset-inline-end: 12px;
+  max-width: calc(100% - 44px);
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: var(--soft);
+  color: var(--accent);
+  font-size: 12px;
 }
 
 .booking-count {
-  font-size:32px;
-  color:var(--accent);
-  font-weight:bold;
+  font-size: 32px;
+  color: var(--accent);
+  font-weight: bold;
 }
 
 .booking-count span {
-  font-size:14px;
-  margin-inline-start:8px;
+  font-size: 14px;
+  margin-inline-start: 8px;
 }
 
-/* relative يزيح الملاحظة 8px للأسفل ويبقي مكانها الأصلي محجوزًا */
 .intro-note {
-  position:relative;
-  top:8px;
-  margin-bottom:8px;
-  color:var(--muted);
+  position: relative;
+  top: 8px;
+  margin-bottom: 8px;
+  color: var(--muted);
 }
 
 .notice-stage {
-  position:relative;
-  height:175px;
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:white;
+  position: relative;
+  height: 173px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
 }
 
 .notice {
-  position:absolute;
-  width:220px;
-  min-height:100px;
-  padding:14px;
-  border-radius:10px;
+  position: absolute;
+  width: 192px;
+  min-height: 72px;
+  padding: 14px;
+  border-radius: 10px;
 }
 
-/* التنبيه المهم فوق التنبيه العام في منطقة التداخل */
 .urgent {
-  top:14px;
-  inset-inline-start:14px;
-  z-index:2;
-  background:#FEF3C7;
-  color:#92400E;
+  top: 14px;
+  inset-inline-start: 14px;
+  z-index: 2;
+  background: #fef3c7;
+  color: #92400e;
 }
 
 .routine {
-  top:55px;
-  inset-inline-start:65px;
-  z-index:1;
-  background:var(--soft);
-  padding-top:60px;
-  min-height:105px;
-  font-size:13px;
+  top: 55px;
+  inset-inline-start: 65px;
+  z-index: 1;
+  background: var(--soft);
+  padding-top: 60px;
+  min-height: 31px;
+  font-size: 13px;
 }
 
 .notice p {
-  font-size:12px;
-  margin:0;
+  font-size: 12px;
+  margin: 0;
 }
 
-/* صندوق الطلبات بارتفاع 280px ويتمرر عموديًا داخله */
 .requests {
-  height:280px;
-  overflow-y:auto;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:12px;
+  height: 278px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
 }
 
-/* sticky يحتاج top حتى يلتصق بأعلى الصندوق */
 .requests-title {
-  position:sticky;
-  top:0;
-  z-index:2;
-  background:var(--accent);
-  color:white;
-  padding:12px 18px;
-  margin:0;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--accent);
+  color: white;
+  padding: 12px 18px;
+  margin: 0;
 }
 
 .request {
-  padding:16px 18px;
-  border-bottom:1px solid var(--line);
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
 }
 
 .request p {
-  color:var(--muted);
-  margin:5px 0 0;
-  font-size:14px;
+  color: var(--muted);
+  margin: 5px 0 0;
+  font-size: 14px;
 }
 
-/* صف الفعاليات يتمرر أفقيًا داخل قسمه فقط */
 .event-scroll {
-  overflow-x:auto;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:14px;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
 }
 
 .event-row {
-  display:flex;
-  gap:12px;
-  width:998px;
+  display: flex;
+  gap: 12px;
+  width: 998px;
 }
 
 .event {
-  flex-shrink:0;
-  width:190px;
-  padding:20px 12px;
-  border-radius:8px;
-  background:var(--soft);
-  text-align:center;
-  font-size:14px;
+  flex-shrink: 0;
+  width: 166px;
+  padding: 20px 12px;
+  border-radius: 8px;
+  background: var(--soft);
+  text-align: center;
+  font-size: 14px;
 }
 
-/* fixed يثبت الرابط بنافذة المتصفح أثناء تمرير الصفحة */
 .help-link {
-  position:fixed;
-  bottom:20px;
-  inset-inline-end:20px;
-  padding:10px 20px;
-  background:var(--accent);
-  color:white;
-  border-radius:30px;
-  text-decoration:none;
-  z-index:5;
+  position: fixed;
+  bottom: 20px;
+  inset-inline-end: 20px;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  z-index: 5;
 }
 
-/* مساحة أسفل الصفحة حتى لا يغطي الرابط الثابت آخر المحتوى */
 .footer {
-  padding-bottom:100px;
+  padding-bottom: 100px;
 }
